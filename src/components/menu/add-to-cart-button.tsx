@@ -84,7 +84,7 @@ function AddToCartButton({ item }: { item: ProductWithRelations }) {
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-10">
-          <div className="space-y-4 text-center block">
+          <div className="space-y-4 text-center">
             <Label htmlFor="pick-size">Pick your size</Label>
             <PickSize
               sizes={item.sizes}

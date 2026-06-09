@@ -13,7 +13,7 @@ export enum Routes {
   MENU = "menu",
   ABOUT = "about",
   CONTACT = "contact",
-  AUTH = "auth",
+  AUTH = "signin",
   CART = "cart",
   PROFILE = "profile",
   ADMIN = "admin",

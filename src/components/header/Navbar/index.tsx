@@ -26,7 +26,7 @@ const Navbar = () => {
     {
       id: crypto.randomUUID(),
       title: "Login",
-      href: Routes.AUTH,
+      href: `${Routes.AUTH}`,
     },
   ];
   return (
